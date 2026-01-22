@@ -14,7 +14,7 @@
     "eslint-config-prettier": "^8.5.0",
     "eslint-plugin-prettier": "^4.0.0",
     "jotai": "^1.6.7",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "prettier": "^2.7.1",
     "qrcode.react": "^3.0.2",
     "react": "17.0.2",
